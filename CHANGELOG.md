@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.85.0 (2026-12-02)
+
+* Upgrade lucide icons to v1.85.0 (2015 → 2169 icons, 277 → 321 aliases)
+
 ## 1.66.0 (2026-11-01)
 
 * Upgrade lucide icons to v1.66.0 (1903 → 2015 icons, 268 → 277 aliases)
